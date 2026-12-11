@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "CheatMenuEscapeFromTarkov": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.1"
+  },
+  "rev": "fnv8-55af"
+}
