@@ -1,0 +1,8 @@
+# t5mx-f51cef
+composer.lock
+target/
+*.exe
+.idea/
+*.class
+*.log
+# auvv-354c
